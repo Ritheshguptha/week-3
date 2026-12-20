@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+    .container1{
+        display:block;
+        padding:10px;
+        box-sizing: border-box;
+    }
+
+    .container2{
+        display:inline;
+        padding:10px;
+        box-sizing: content-box;
+    }
+
+    .container3{
+        display:inline-block;
+        padding:10px;
+    }
+
+    div{
+        margin: 10px;
+        border-radius:7px;
+    }
+
+</style>
+</head>
+<body>
+    <div class="container1">
+        <div style="border-color: rgb(1, 138, 250); border-width: 2px; border-style: solid;">1</div>
+        <div style="border-color: rgb(1, 250, 167); border-width: 2px; border-style: solid;">2</div>
+        <div style="border-color: rgb(32, 94, 145); border-width: 2px; border-style: solid;">3</div>
+    </div>
+    <br><br>
+    <div class="container2">
+        <div style="border-color: rgb(1, 138, 250); border-width: 2px; border-style: solid;">1</div>
+        <div style="border-color: rgb(1, 250, 167); border-width: 2px; border-style: solid;">2</div>
+        <div style="border-color: rgb(32, 94, 145); border-width: 2px; border-style: solid;">3</div>
+    </div>
+    <br><br>
+    <div class="container3">
+        <div style="border-color: rgb(1, 138, 250); border-width: 2px; border-style: solid;">1</div>
+        <div style="border-color: rgb(1, 250, 167); border-width: 2px; border-style: solid;">2</div>
+        <div style="border-color: rgb(32, 94, 145); border-width: 2px; border-style: solid;">3</div>
+    </div>
+</body>
+</html>

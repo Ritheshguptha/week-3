@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+    p{
+        color:orange;
+    }
+
+    #div1{
+        color:green;
+    }
+
+    .list1{
+        color:blue;
+    }
+
+    a[href*="http"]{
+        color:teal;
+        text-decoration:none;
+        font-size: 40px;
+    }
+
+    a:hover{
+        text-decoration:underline;
+    }
+
+    p::first-letter{
+        color:red;
+        font-size: 20px;
+    }
+
+    li:nth-child(even){
+        background-color:red;
+        color:white;
+    }
+
+    div::before{
+        content:"-->";
+    }
+
+    </style>
+</head>
+<body>
+    <h1 id="head1">HTML</h1>
+    <h1 id='head2'>CSS</h1>
+    <h1 id='head3'>JAVASCRIPT</h1>
+
+    <p>html</p>
+    <p>css</p>
+    <p>javascript</p>
+
+    <ul>
+        <li class="list1">html</li>
+        <li class="list1">css</li>
+        <li>javascript</li>
+    </ul>
+
+    <ol>
+        <li class="list1">python</li>
+        <li class="list1">java</li>
+        <li>C language</li>
+    </ol>
+
+    <ol>
+        <li>one</li>
+        <li>two</li>
+        <li>three</li>
+        <li>four</li>
+        <li>five</li>
+        <li>six</li>
+    </ol>
+
+    <div id="div1">Division tag 1</div>
+    <div id="div1">Division tag 2</div>
+
+    <a href="https://www.w3schools.com/w3css/">Click here to learn CSS W3 Schools</a><br>
+    <a href="https://www.geeksforgeeks.org/css/css-tutorial/">Click here to learn CSS Geeks for Geeks</a>
+
+</body>
+</html>
