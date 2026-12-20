@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: gray;
+    }
+
+    body {
+      margin-top: 40px;
+      height: 1000px;
+    }
+
+    .static {
+      position: static;
+      top: 20px;
+      left: 20px;
+      background: blue;
+    }
+
+    .relative {
+      position: relative;
+      top: 20px;
+      left: 20px;
+      background: green;
+    }
+
+    img {
+      float: left;
+      width: 80px;
+      height: 80px;
+      margin-right: 10px;
+    }
+
+    .parent {
+      position: relative;
+      clear: both;
+    }
+
+    .sidebar {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100px;
+      background: lightgray;
+    }
+
+    .content {
+      margin-left: 110px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>Fixed Header</header>
+
+  <div class="static">Static Box</div>
+  <div class="relative">Relative Box</div>
+
+  <p>
+    <img>
+    This paragraph wraps next to the image floated to the left.
+  </p>
+
+  <div class="parent">
+    <div class="sidebar">Sidebar</div>
+    <div class="content">Fluid content area</div>
+  </div>
+
+</body>
+</html>
