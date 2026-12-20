@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    button {
+      background: blue;
+      transition: background 0.3s;
+      margin-bottom: 20px
+    }
+
+    button:hover {
+      background: green;
+    }
+
+    .box {
+      width: 50px;
+      height: 50px;
+      background: red;
+      animation: rotate 2s linear infinite;
+    }
+
+    @keyframes rotate {
+      from {
+        transform: rotate(0deg);
+      }
+      to {
+        transform: rotate(360deg);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <button>Hover Me</button>
+  <div class="box"></div>
+
+</body>
+</html>
